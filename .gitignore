@@ -1,0 +1,13 @@
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+*.Rout
+*.log
+
+data/
+*.db
+*.sqlite
+*.sqlite3
+
+artifacts/
